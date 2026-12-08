@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [1.23.2](https://github.com/agentclientprotocol/agent-client-protocol/compare/v1.23.1...v1.23.2) - 2026-12-08
+
+### Other
+
+- *(unstable)* clarify optional arrays for session options ([#3080](https://github.com/agentclientprotocol/agent-client-protocol/pull/3080))
+
 ## [1.23.1](https://github.com/agentclientprotocol/agent-client-protocol/compare/v1.23.0...v1.23.1) - 2026-12-07
 
 ### Other

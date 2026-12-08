@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.36.2](https://github.com/agentclientprotocol/agent-client-protocol/compare/schema-v1.36.1...schema-v1.36.2) - 2026-12-08
+
+### Other
+
+- *(unstable)* clarify optional arrays for session options ([#3080](https://github.com/agentclientprotocol/agent-client-protocol/pull/3080))
+
 ## [1.36.1](https://github.com/agentclientprotocol/agent-client-protocol/compare/schema-v1.36.0...schema-v1.36.1) - 2026-12-07
 
 ### Other
